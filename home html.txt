@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+<style>
+body{
+    background-color: #FFF8DC;
+    font-family: Arial;
+}
+
+h1{
+    color: darkblue;
+    text-align: center;
+}
+
+h2{
+    color: darkgreen;
+    text-align: center;
+}
+
+h3{
+    color: brown;
+}
+
+p{
+    color: black;
+    font-size: 18px;
+}
+
+ul,ol{
+    color: darkslategray;
+    font-size: 18px;
+}
+
+hr{
+    border: 1px solid gray;
+}
+</style>
+</head>
+<body>
+
+    <h1 align="center">PACK YOUR BAGS - Travel Planning Agency</h1>
+
+    <h2 align="center">Welcome to PACK YOUR BAGS!</h2>
+
+    <p align="center">Get ready for your favourite destination.</p>
+
+    <p>
+        We provide domestic and international travel packages, hotel bookings,
+        transportation, and guided tours.
+    </p>
+
+    <h3>Services</h3>
+
+    <ul>
+        <li>Domestic Tours</li>
+        <li>International Tours</li>
+        <li>Hotel Bookings</li>
+        <li>Flight Bookings</li>
+        <li>Holiday Packages</li>
+    </ul>
+
+    <h3>Popular Destinations</h3>
+
+    <ol>
+        <li>Paris</li>
+        <li>Korea</li>
+        <li>Japan</li>
+        <li>Kerala</li>
+        <li>Kashmir</li>
+        <li>Udaipur</li>
+    </ol>
+
+    <h3>Contact Information</h3>
+
+    <p>Email: packyourbags@gmail.com</p>
+    <p>Phone: 890003467</p>
+    <p>Address: Hyderabad, Telangana</p>
+
+    <hr>
+
+    <p>Thank You for Visiting!</p>
+    <p>Happy Holidays!</p>
+<p><a href="login.html">Back to Login</a></p>
+
+</body>
+</html>

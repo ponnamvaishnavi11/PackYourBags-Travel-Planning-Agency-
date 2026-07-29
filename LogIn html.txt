@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Planning Agency</title>
+<style>
+body{
+    background-color: #E6F7FF;
+    font-family: Arial;
+}
+
+h1{
+    color: darkblue;
+}
+
+h2{
+    color: darkgreen;
+}
+
+p{
+    color: black;
+}
+
+form{
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid navy;
+}
+
+input,select{
+    margin: 5px;
+}
+
+input[type="submit"]{
+    background-color: green;
+    color: white;
+}
+
+input[type="reset"]{
+    background-color: red;
+    color: white;
+}
+
+a{
+    color: blue;
+}
+</style>
+</head>
+<body>
+
+    <h1 align="center">Pack Your Bags - Travel Planning Agency</h1>
+
+    <p align="center">
+        Welcome to our Travel Planning Agency.<br>
+        Please login to continue.
+    </p>
+
+    <h2 align="center">User Login</h2>
+
+    <form action="home.html" align="center">
+
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username">
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+
+        <input type="checkbox" id="remember" name="remember">
+        <label for="remember">Remember Me</label>
+        <br><br>
+
+        <input type="submit" value="Login">
+        <input type="reset" value="Clear">
+        <br><br>
+
+        <a href="#">Forgot Password?</a>
+        <br><br>
+
+        <p>Don't have an account?</p>
+        <a href="#">Register Here</a>
+
+    </form>
+
+</body>
+</html>

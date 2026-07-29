@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+</head>
+
+<body style="background-color: lightblue;">
+
+    <center>
+        <h1>Travel Planning Agency</h1>
+
+        <form action="login.html">
+            <fieldset style="width:400px; background-color:white;">
+                <legend><h2>Registration Form</h2></legend>
+
+                <label>Full Name:</label><br>
+                <input type="text" name="fullname" size="40" required><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" name="email" size="40" required><br><br>
+
+                <label>Phone Number:</label><br>
+                <input type="tel" name="phone" size="40" required><br><br>
+
+                <label>Username:</label><br>
+                <input type="text" name="username" size="40" required><br><br>
+
+                <label>Password:</label><br>
+                <input type="password" name="password" size="40" required><br><br>
+
+                <label>Confirm Password:</label><br>
+                <input type="password" name="confirm_password" size="40" required><br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+
+                <br><br>
+
+                Already have an account?
+                <a href="login.html">Login Here</a>
+
+            </fieldset>
+        </form>
+    </center>
+
+</body>
+</html>
